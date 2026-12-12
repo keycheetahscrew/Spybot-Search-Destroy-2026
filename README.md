@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Spybot Search & Destroy** for Windows.
-
-<p align="center">
-  <a href="https://spybot-search-destroy.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Spybot%20Search%20&%20Destroy-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Spybot Search & Destroy">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Spybot Search Destroy** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[spybot-search-destroy.nexustool.fun](https://spybot-search-destroy.nexustool.fun/)** |
-| **Full URL** | `https://spybot-search-destroy.nexustool.fun/` |
+| **Direct link** | **[Download](https://mxcsdchijho.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — spybot-search-destroy.nexustool.fun](https://spybot-search-destroy.nexustool.fun/)** (link above)
+1. Open **[Link](https://mxcsdchijho.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://spybot-search-destroy.nexustool.fun/"><strong>⬇ Download Spybot Search & Destroy now</strong></a></p>
-
----
 
 ## About
 
